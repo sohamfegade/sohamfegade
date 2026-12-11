@@ -1,10 +1,56 @@
 <h1 align="center">Hey 👋, I'm Soham Fegade</h1>
-<h3 align="center">AI & Data Science Student | Tenacious | Open Source Contributor</h3>
+<h3 align="center">AI & Data Science Student | Tenacious</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sohamfegade&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/sohamfegade?label=Followers&style=flat" alt="Followers" />
 </p>
+
+<pre>
+<table align="center" width="100%">
+<tr>
+<td valign="top">
+               .,,,,,,,,,,.
+           .,@&&&%%,,%%&@&%,
+          @&&%*` %`  `%**  "%,
+        .,& ,``           , '%%.
+       @ `    ,, ,@#####%, ,%&%
+       '    @@@@@@@@@@@@@@  %%%
+        .   @@%%@@@@@@%%@@.  .
+        ,  @@@%%%@@@@%%%@@@  `
+       @  @@@@**@@@@%%%%@@@  #'
+       %*@@@@@@@@@@%@%%@@@@@*#
+       &%@@@@%@@@@@%%,%@@@@@*@
+       *#@@@@@%%%**@@*@#%###%/
+          @@@@@@@@@@@%###%
+          @@@@@@@@@@@@%%@;
+         ,@@@%@@%**#  #%%%,
+        /= @@@@@%%%#%%#&%%
+       /@ @@@@@@@@@@@@@@@#,
+    .,,@@@#@@@@@@@@@@@@@@@%.@%
+  ...*@@@@@@@@@@ @@@@@@@@@@@* @@@%...
+.@@@@@@@@@@@@@&%#@@@@@@@@@@@#,*@@*@@@@@..
+@@@@@@@@@@@*     '"%#**@@@@@*@/*'"*.%@@@@@@@@
+@%%@@@@@@@&**         "*%%@@&/*"   .%@@@%###*#.
+## @%%@&%%%%%%#&*       **/     .*.#%%%%%%%/%%*#
+</td>
+<td valign="top">
+> developer.info
+
+Name        :: Soham Fegade
+Role        :: AI & Data Science Student
+Location    :: Navi Mumbai, India
+
+Focus       :: Full-Stack • Data Science • Gen AI
+Languages   :: Python | Java | C++ | JavaScript
+Tech Stack  :: React • Node.js • Express • MongoDB • MySQL
+
+Org         :: SHAIDS-DMCE
+Motto       :: Tenacious.
+</td>
+</tr>
+</table>
+</pre>
 
 <table align="center" width="100%">
   <tr>
