@@ -2,8 +2,6 @@
 <h3 align="center">AI & Data Science Student | Tenacious</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/soham-fegade"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sohamfegade3@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" alt="Gmail" /></a>
   <img src="https://komarev.com/ghpvc/?username=sohamfegade&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/sohamfegade?label=Followers&style=flat" alt="Followers" />
 </p>
@@ -28,14 +26,22 @@
   </a>
 </p>
 
-<h3 align="center">📌 GitHub Overview</h3>
+<h2 align="center">🐍 Contribution Snake</h2>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sohamfegade&theme=tokyonight" alt="GitHub Overview" />
+  <img src="https://raw.githubusercontent.com/sohamfegade/sohamfegade/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sohamfegade&theme=tokyonight" alt="Languages by Repository" width="100%" /></td>
-    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sohamfegade&theme=tokyonight" alt="Languages by Commit" width="100%" /></td>
-  </tr>
-</table>
+<h2 align="center">📊 Most Used Languages</h2>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=sohamfegade&layout=donut&langs_count=5&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<h2 align="center">📫 Connect with Me</h2>
+<p align="center">
+  <a href="https://www.linkedin.com/in/soham-fegade">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sohamfegade3@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
+  </a>
+</p>
