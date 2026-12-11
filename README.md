@@ -1,5 +1,5 @@
 <h1 align="center">Hey 👋, I'm Soham Fegade</h1>
-<h3 align="center">AI & Data Science Student | Tenacious</h3>
+<h3 align="center">AI & Data Science Student | Tenacious | Open Source Contributor</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sohamfegade&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
