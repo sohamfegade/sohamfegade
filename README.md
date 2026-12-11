@@ -6,52 +6,6 @@
   <img src="https://img.shields.io/github/followers/sohamfegade?label=Followers&style=flat" alt="Followers" />
 </p>
 
-<pre>
-<table align="center" width="100%">
-<tr>
-<td valign="top">
-               .,,,,,,,,,,.
-           .,@&&&%%,,%%&@&%,
-          @&&%*` %`  `%**  "%,
-        .,& ,``           , '%%.
-       @ `    ,, ,@#####%, ,%&%
-       '    @@@@@@@@@@@@@@  %%%
-        .   @@%%@@@@@@%%@@.  .
-        ,  @@@%%%@@@@%%%@@@  `
-       @  @@@@**@@@@%%%%@@@  #'
-       %*@@@@@@@@@@%@%%@@@@@*#
-       &%@@@@%@@@@@%%,%@@@@@*@
-       *#@@@@@%%%**@@*@#%###%/
-          @@@@@@@@@@@%###%
-          @@@@@@@@@@@@%%@;
-         ,@@@%@@%**#  #%%%,
-        /= @@@@@%%%#%%#&%%
-       /@ @@@@@@@@@@@@@@@#,
-    .,,@@@#@@@@@@@@@@@@@@@%.@%
-  ...*@@@@@@@@@@ @@@@@@@@@@@* @@@%...
-.@@@@@@@@@@@@@&%#@@@@@@@@@@@#,*@@*@@@@@..
-@@@@@@@@@@@*     '"%#**@@@@@*@/*'"*.%@@@@@@@@
-@%%@@@@@@@&**         "*%%@@&/*"   .%@@@%###*#.
-## @%%@&%%%%%%#&*       **/     .*.#%%%%%%%/%%*#
-</td>
-<td valign="top">
-> developer.info
-
-Name        :: Soham Fegade
-Role        :: AI & Data Science Student
-Location    :: Navi Mumbai, India
-
-Focus       :: Full-Stack • Data Science • Gen AI
-Languages   :: Python | Java | C++ | JavaScript
-Tech Stack  :: React • Node.js • Express • MongoDB • MySQL
-
-Org         :: SHAIDS-DMCE
-Motto       :: Tenacious.
-</td>
-</tr>
-</table>
-</pre>
-
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center"><img src="https://github-stats-extended.vercel.app/api?username=sohamfegade&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" width="100%" /></td>
